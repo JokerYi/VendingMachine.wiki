@@ -1,4 +1,4 @@
-# # # # # # Introduction
+# Introduction
 In our group project, we are going to build a vending machine. The vending machine can detecting the movement of human through PIR motion sensor, determining and counting the coins including quarters, dimes, nickels, and pennies,  selecting the items through pressing keypad, voice control, and RFID. So our vending machine provide two payment ways for customers to purchase items through cash(coins) and RFID, and two methods for customers to select goods such as voice control and keypad pression. 
 
 First, in order to save energy but activated the vending machine on time when the customers are coming, we decide to use the PIR motion sensor to determine the motion of human so that the vending machine will turn off when there are no one stand in front of the vending machine, and the vending machine can active immediately when customers are coming such as turn on the built-in LED and voice control.
