@@ -9,3 +9,11 @@ Second, there are two ways provided to customers about payment methods. The one 
 Third, there are also two ways provided for customers to select their items. The one way is to use the keypad. There is a keypad embedded into the vending machine so that the customers can press the number of the items and the quantity of the goods that they want to buy. The other way is to use the voice sensor to determine the frequency of human’s voice to select the items. It provides the convenience to those customers who carried a lot of stuff or disabled people. 
 
 Besides these sensor above, we may also use the LED to light up the items inside of the vending machine, and use the servo to transfer the goods from inside of vending machine to outside of customers. Also, buzzers will also be needed as a speaker of warning tone. 
+
+
+# Team Member
+Yi Zhan
+Yezhou Ni
+Hanqing Nie
+Haitao Lu
+Professor: Dr. Rajasekhas
