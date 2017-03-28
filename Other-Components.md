@@ -1,0 +1,1 @@
+We will also use LED, Buzzer, Servo, PIR motion sensor, and some other elements for the vending machine.
