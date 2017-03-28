@@ -13,7 +13,11 @@ Besides these sensor above, we may also use the LED to light up the items inside
 
 # Team Member
 Yi Zhan
+
 Yezhou Ni
+
 Hanqing Nie
+
 Haitao Lu
+
 Professor: Dr. Rajasekhas
